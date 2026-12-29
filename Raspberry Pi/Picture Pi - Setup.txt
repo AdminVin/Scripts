@@ -39,6 +39,7 @@ ca-certificates \
 tzdata \
 samba \
 samba-common-bin \
+python3-opencv \
 && sudo systemctl restart apache2
 
 
