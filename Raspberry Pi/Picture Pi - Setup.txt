@@ -40,7 +40,10 @@ tzdata \
 samba \
 samba-common-bin \
 python3-opencv \
-&& sudo systemctl restart apache2
+python3-picamera2 \
+rpicam-apps \
+&& sudo systemctl restart apache2 \
+&& sudo apt autoremove -y
 
 
 * Apache Modifications
