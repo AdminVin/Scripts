@@ -42,6 +42,7 @@ samba-common-bin \
 python3-opencv \
 python3-picamera2 \
 rpicam-apps \
+python3-paho-mqtt \
 && sudo systemctl restart apache2 \
 && sudo apt autoremove -y
 
